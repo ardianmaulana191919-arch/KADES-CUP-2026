@@ -1,5 +1,3 @@
-# KADES-CUP-2026
-KADES CUP 2026 WEB
 <!DOCTYPE html>
 <html lang="id">
 <head>
